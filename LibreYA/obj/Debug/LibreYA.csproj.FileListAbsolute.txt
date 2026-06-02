@@ -1,0 +1,15 @@
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\bin\Debug\LibreYA.exe
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\bin\Debug\LibreYA.exe.config
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.csproj.AssemblyReference.cache
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.Form1.resources
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.Form2.resources
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.Form3.resources
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.Properties.Resources.resources
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.csproj.GenerateResource.cache
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.csproj.CoreCompileInputs.cache
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.exe
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.pdb
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\bin\Debug\LibreYA.pdb
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.Form4.resources
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.Form5.resources
+C:\Users\Arley Reyes\source\repos\LibreYA\LibreYA\obj\Debug\LibreYA.Form6.resources
